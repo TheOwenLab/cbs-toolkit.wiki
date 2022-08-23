@@ -40,7 +40,7 @@ echo $GH_PAT | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
 docker pull ghcr.io/theowenlab/cbspython:latest
 ```
 
-That's it! CBS Python is now installed on your machine, and you can use the Docker command (or datalad-containers) to invoke various magical commands.
+That's it! CBS Python is now installed on your machine, and you can use the Docker `run` command (or `datalad-containers run`) to invoke various magical commands.
 
 # Script Entrypoints
 The toolkit provided in this Docker image is really just a collection of Python scripts (kinda) that process your input files (e.g., a raw CBS data export in .csv form) and save some output files. Any of the following [entrypoints](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#entrypoint-script) can be executed in your terminal with a `docker run ...` command. Details are provided below.
@@ -61,10 +61,6 @@ Batch encryption of files using Fernet encryption - which is an implementation o
 
 ## cbs_decrypt
 Batch decrypt files that have been encrypted by `cbs_encrypt`. More information to added...
-
-### Footnotes
-1. They're called "script entrypoints" (rathen than just scripts) because you are overriding the default command that is executed when the container is launched; hence, they're like "entrypoints" to the running container.
-2. An "assessment" is a set of CBS scores belonging to a participant at a given time. Typically, this would be one "time point" of study. Scores can be linked by a variable called `session_id` or `time_point` or `report`. An assessment can contain any number of tasks, and that depends on the study design and trial setup. Different "batches" can have different tasks.
 
 # Usage Instructions
 
