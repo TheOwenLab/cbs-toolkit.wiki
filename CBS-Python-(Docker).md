@@ -6,7 +6,7 @@ Basically, this Docker image contains a functional Python environment for workin
 
 Note, these tools do not include any statistics or analysis routines! You'll have to use your software of choice (R, SPSS, Python, etc.) to read and analyze the data saved by the commands you run here.
 
-Why use Docker for this stuff? Well, it makes it easy to distribute these tools for others to use without having to worry about what kind of computer they're using, or what specific Python version, or package versions, are installed. Better yet, you don't even have to know how to use Python in order to use all these Python scripts! Also, it's easy to distribute updates for these tools without having to worry about dependencies, etc; Docker just pulls the latest image when a new one is available. There are lots of reasons! Go forth and Google...
+Why use Docker for this stuff? Well, it makes it easy to distribute these tools for others to use without having to worry about what kind of computer they're using, or what specific Python version, or package versions, are installed. Better yet, you don't even have to know how to use Python in order to use all these Python scripts! Also, it's easy to distribute updates for these tools without having to worry about dependencies, etc; you can just tell Docker to pull the latest image when sa new one is available. There are lots of reasons! Go forth and Google...
 
 # Getting Started
 

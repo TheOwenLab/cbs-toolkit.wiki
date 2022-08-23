@@ -4,6 +4,9 @@ Welcome to the **cbs-toolkit** wiki!
 Want to learn about the data created by your CBS trial?
 (links to pages, TBI)
 
+Learn the lingo:
+- [Glossary](https://github.com/TheOwenLab/cbs-toolkit/wiki/Glossary)
+
 # Software
 Want to use our software toolkit?
 - [CBS Python (Docker)](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker))
@@ -11,3 +14,4 @@ Want to use our software toolkit?
 Learn about the specific tools:
 - [cbs_parse_data](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_parse_data)
 - 
+
