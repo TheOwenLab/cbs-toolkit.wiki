@@ -20,29 +20,8 @@ Either way, you will have to use a command-line terminal (e.g., on [MacOS](https
 1. Make sure that you have [Docker](https://www.docker.com/) installed. See instructions for [MacOS](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), [Linux](https://docs.docker.com/desktop/install/linux-install/), etc.
 1. In your terminal of choice, test your Docker installation: 
 ```
-# Running the following command should display the subsequent output:
-$ docker run hello-world
-
-Hello from Docker!
-This message shows that your installation appears to be working correctly.
-
-To generate this message, Docker took the following steps:
- 1. The Docker client contacted the Docker daemon.
- 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
-    (amd64)
- 3. The Docker daemon created a new container from that image which runs the
-    executable that produces the output you are currently reading.
- 4. The Docker daemon streamed that output to the Docker client, which sent it
-    to your terminal.
-
-To try something more ambitious, you can run an Ubuntu container with:
- $ docker run -it ubuntu bash
-
-Share images, automate workflows, and more with a free Docker ID:
- https://hub.docker.com/
-
-For more examples and ideas, visit:
- https://docs.docker.com/get-started/
+# Running the following command should display a "Hello from Docker!" message:
+docker run hello-world
 ```
 
 ## Accessing the CBS Python Image
@@ -52,22 +31,18 @@ Our image is *not* stored on the DockerHub registry, but rather in a GitHub pack
 2. Create a [Personal Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) for your GitHub account. This acts like a secondary password for your account that grants restricted permissions. The only "scope" (permission) required for our purposes is `read:packages`.
 3. In your terminal, use your new token to log the Docker application into the [Github container registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry):
 ```
-$ export GH_PAT=PASTE_YOUR_TOKEN_HERE
-$ echo $GH_PAT | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
-> Login Succeeded
+export GH_PAT=PASTE_YOUR_TOKEN_HERE
+echo $GH_PAT | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
 ```
+
 4. Pull the image from the GH registry to your local machine:
 ```
-$ docker pull ghcr.io/theowenlab/cbspython:latest
-latest: Pulling from theowenlab/cbspython
-Digest: sha256:f8dae61973825c2f51d7c841466564de43272eda587918aac2b6618607808afe
-...
-ghcr.io/theowenlab/cbspython:latest
+docker pull ghcr.io/theowenlab/cbspython:latest
 ```
 
 That's it! CBS Python is now installed on your machine, and you can use the Docker command (or datalad-containers) to invoke various magical commands.
 
-# Entrypoints
+# Script Entrypoints
 The toolkit provided in this Docker image is really just a collection of Python scripts (kinda) that process your input files (e.g., a raw CBS data export in .csv form) and save some output files. Any of the following entrypoints<sup>1</sup> can be executed in your terminal with a `docker run ...` command. Details are provided below.
 
 ## cbs_parse_data
@@ -93,22 +68,34 @@ Batch decrypt files that have been encrypted by `cbs_encrypt`. More information 
 
 # Usage Instructions
 
-## Running CBS Python in a Datalad Pipeline
+## Running a CBS Python Script in a Datalad Pipeline
 - To be implemented at a later time (need to test the GHCR implementation....)
 
-## Manually Running CBS Python
-1. Navigate to the folder containing your raw CBS data export (in a .csv form) (e.g., `cd ~/Documents/myproject/data/`)
-1. Run the required script in a container: `docker run --rm -it -v $PWD:/tmp -w /tmp conorwild/cbspython:latest <entrypoint arg1 arg2 ...>`; replace `<entrypoint arg1 arg2 ...>` with the desired entrypoint name and the arguments (don't include the `<`/`>`!)
+## Manually Running a CBS Python Script
+Each of the scripts provided in this toolkit can be executed in your terminal by using a `docker run ...` command that looks like this:
 
-For example, try this: `docker run --rm -it -v $PWD:/tmp -w /tmp conorwild/cbspython:latest cbspython --help`
+```docker run --rm -it -v $PWD:/tmp -w /tmp ghcr.io/theowenlab/cbspython:latest ENTRYPOINT_NAME ARG1 ARG2 ETC```
 
 Ok, the command above:
- - creates and runs a new container ("`docker run`"), 
- - based on the latest cbspython image ("`conorwild/cbspython:latest`"; will auto-fetch if an update is available),
- - mounts your current working directory to `/tmp` ("`-v $PWD:/tmp`") ,
- - sets the containers working directory to that folder ("`-w tmp`")
- - and executes the remaining stuff (i.e., the python script with supplied arguments) within the container's environment.
+ - creates and runs a new container ("`docker run`"),
+ - that will be removed ater it is done running ("`--rm`"),
+ - in an interactive mode ("`-it`"),
+ - using the latest cbspython image ("`ghcr.io/theowenlab/cbspython:latest`"),
+ - mounts your current working directory to `/tmp` ("`-v $PWD:/tmp`"),
+ - sets the containers working directory to that folder ("`-w tmp`"),
+ - and executes the remaining stuff (i.e., the script name with supplied arguments) within the container's environment.
 
+For example, try looking at the "help" displayed by cbs_parse_data:
+
+```docker run --rm -it -v $PWD:/tmp -w /tmp ghcr.io/theowenlab/cbspython:latest cbs_parse_data --help```
+
+To run one of our scripts on your CBS data:
+1. Navigate to the folder containing your raw CBS data export (in a .csv form) (e.g., `cd ~/Documents/myproject/data/`)
+1. Run the desired script in a container:
+```
+# Replace ENTRYPOINT_NAME with one of the above script names, and ARGUMENTS with the required arguments.
+docker run --rm -it -v $PWD:/tmp -w /tmp ghcr.io/theowenlab/cbspython:latest ENTRYPOINT_NAME ARGUMENTS
+```
 
 # Notes for Myself
 
