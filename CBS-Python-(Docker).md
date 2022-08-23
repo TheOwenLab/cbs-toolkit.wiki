@@ -97,6 +97,17 @@ To run one of our scripts on your CBS data:
 docker run --rm -it -v $PWD:/tmp -w /tmp ghcr.io/theowenlab/cbspython:latest ENTRYPOINT_NAME ARGUMENTS
 ```
 
+# Image Details (Components)
+The CBS Python Docker image is simply a `python3.9-slim` base image that installs three custom Python pacakges (and required dependencies). The various scripts are provided as console entrypoints by the individual packages:
+
+### [cbspython](https://bitbucket.org/cambridgebrainsciences/cbspython/src/main/)
+- Private CBS repository, for now.
+- Provides the `cbs_parse_data` and `cbs_score_calculator` console scripts, and other various functionality.
+
+### [cbsencrypt](https://github.com/conorwild/cbs-encrypt)
+- Provides the `cbs_encrypt` and `cbs_decrypt` console scripts.
+
+
 # Notes for Myself
 
 ## Build

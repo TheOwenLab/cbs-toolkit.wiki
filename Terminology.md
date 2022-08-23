@@ -4,7 +4,7 @@ A set of CBS scores belonging to a single participant that were collected at a s
 ### Batch
 
 ### Entrypoint (Script)
-The command that used to override the default command that is executed when a Docker container is launched. They are often, but not always, synonymous with the name of a script because the entrypoint usually points to an executable script within a Docker container. AKA "script entrypoint"
+The command that used to override the default command that is executed when a Docker container is launched. They are often, but not always, synonymous with the name of a script because the entrypoint usually points to an executable script within a Docker container. AKA "script entrypoint".
 
 ### Task / Test
 One of the twelve cognitive tasks in the Cambridge Brain Sciences battery.
