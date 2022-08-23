@@ -2,7 +2,7 @@
 
 Here you will find instructions about installing and using our software toolkit (aka CBS Python) that is contained in a pre-built and (hopefully!) easy-to-use [Docker](https://www.docker.com/) image.
 
-Basically, this Docker image contains a functional Python environment for working with Cambridge Brain Sciences (CBS) data. It includes custom Python packages (and their required dependencies) for performing common preprocessing routines. Consider this Docker image an alternative to having to install and maintain a Python development environment; instead, just spin up a container and make use of all the Python-ic goodness stored inside! You can preprocess your CBS datasets to extract score features, re-organize the data, calculate norms, calculate domain scores, encrypt your data files, and other things. These functions are all accessed using ["Script Entrypoints"](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbspython-docker#entrypoints) - see below for descriptions. 
+Basically, this Docker image contains a functional Python environment for working with Cambridge Brain Sciences (CBS) data. It includes custom Python packages (and their required dependencies) for performing common preprocessing routines. Consider this Docker image an alternative to having to install and maintain a Python development environment; instead, just spin up a container and make use of all the Python-ic goodness stored inside! You can preprocess your CBS datasets to extract score features, re-organize the data, calculate norms, calculate domain scores, encrypt your data files, and other things. These functions are all accessed using ["Script Entrypoints"](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker)#script-entrypoints) - see below for descriptions. 
 
 Note, these tools do not include any statistics or analysis routines! You'll have to use your software of choice (R, SPSS, Python, etc.) to read and analyze the data saved by the commands you run here.
 
@@ -25,7 +25,7 @@ docker run hello-world
 ```
 
 ## Accessing the CBS Python Image
-Our image is *not* stored on the DockerHub registry, but rather in a GitHub package associated with this repository. To use this image with Docker on your machine you will need to jump through a few extra hoops. 
+Our image is not stored on the DockerHub registry, but rather in a GitHub package associated with this repository. To use this image with Docker on your machine you will need to jump through a few extra hoops. 
 
 1. The image is stored in a *private* GH pcakage (for now), and to gain read access you will need to be added to TheOwenLab's "collaborators" team. Message me on the [Discussion Board](https://github.com/TheOwenLab/cbs-toolkit/discussions) or via [email](conorwild@gmail.com) with your GitHub account name and your intended use case, and I will will grant you access.
 2. Create a [Personal Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) for your GitHub account. This acts like a secondary password for your account that grants restricted permissions. The only "scope" (permission) required for our purposes is `read:packages`.
@@ -78,7 +78,7 @@ Each of the scripts provided in this toolkit can be executed in your terminal by
 
 Ok, the command above:
  - creates and runs a new container ("`docker run`"),
- - that will be removed ater it is done running ("`--rm`"),
+ - that will be removed after it is done running ("`--rm`"),
  - in an interactive mode ("`-it`"),
  - using the latest cbspython image ("`ghcr.io/theowenlab/cbspython:latest`"),
  - mounts your current working directory to `/tmp` ("`-v $PWD:/tmp`"),
