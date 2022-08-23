@@ -1,2 +1,2 @@
 - [Home](https://github.com/TheOwenLab/cbs-toolkit/wiki)
-- [CBS Python (Docker Image)](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbspython-docker)
+- [CBS Python (Docker)](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker))
