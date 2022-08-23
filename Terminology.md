@@ -1,5 +1,5 @@
 ### Assessment
-A set of CBS scores belonging to a single participant that were collected at a specific time. Typically, this would be one "time point" of a study. Individual test scores within an assessment can be linked by a variable called `session_id` or `time_point` or `report`. An assessment can contain any number of [tasks](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#Task/Test), and that depends on the study design and trial setup. The task composition of an assessment is determined by it's [batch](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#Batch) name.
+A set of CBS scores belonging to a single participant that were collected at a specific time. Typically, this would be one "time point" of a study. Individual test scores within an assessment can be linked by a variable called `session_id` or `time_point` or `report`. An assessment can contain any number of [tasks](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#task--test), and that depends on the study design and trial setup. The task composition of an assessment is determined by it's [batch](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#batch) name.
 
 ### Batch
 

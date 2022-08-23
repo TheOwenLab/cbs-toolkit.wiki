@@ -43,10 +43,10 @@ docker pull ghcr.io/theowenlab/cbspython:latest
 That's it! CBS Python is now installed on your machine, and you can use the Docker command (or datalad-containers) to invoke various magical commands.
 
 # Script Entrypoints
-The toolkit provided in this Docker image is really just a collection of Python scripts (kinda) that process your input files (e.g., a raw CBS data export in .csv form) and save some output files. Any of the following [entrypoints](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#Entrypoint-(Script)) can be executed in your terminal with a `docker run ...` command. Details are provided below.
+The toolkit provided in this Docker image is really just a collection of Python scripts (kinda) that process your input files (e.g., a raw CBS data export in .csv form) and save some output files. Any of the following [entrypoints](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#entrypoint-script) can be executed in your terminal with a `docker run ...` command. Details are provided below.
 
 ## cbs_parse_data
-The script takes as an input a raw CBS .csv data export and parses/extracts all kinds of score feature data and saves them into a nice wideform format with one row per [assessment](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#Assessment). 
+The script takes as an input a raw CBS .csv data export and parses/extracts all kinds of score feature data and saves them into a nice wideform format with one row per [assessment](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#assessment). 
 
 ## cbs_score_calculator
 Parses the data like the previous script, but also:
