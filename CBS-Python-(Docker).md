@@ -45,7 +45,7 @@ That's it! CBS Python is now installed on your machine, and you can use the Dock
 # Script Entrypoints
 The toolkit provided in this Docker image is really just a collection of Python scripts (kinda) that process your input files (e.g., a raw CBS data export in .csv form) and save some output files. Any of the following [entrypoints](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#entrypoint-script) can be executed in your terminal with a `docker run ...` command. Details are provided below.
 
-## cbs_parse_data
+## [cbs_parse_data](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_parse_data)
 The script takes as an input a raw CBS .csv data export and parses/extracts all kinds of score feature data and saves them into a nice wideform format with one row per [assessment](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#assessment). 
 
 ## cbs_score_calculator

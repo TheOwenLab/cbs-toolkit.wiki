@@ -44,9 +44,20 @@ optional arguments:
                         Minimize memory usage by dropping the session data field? (default: False)
 ```
 
+# Required (Positional) Arguments
+
+From the above `--help`, you can see that this script requires at least two arguments to run:
+
+1. `input_file` is the name of the input file you want to process. It is probably a .csv file of a raw CBS data export. Must be in your present working directory, or use a relative path in the filename.
+2. `output_name` is how any saved files will named. For example, if you specify `my_parsed_CBS_data` then you will end up with a file called `my_parse_CBS_data.csv`.
+
+# Optional (Named) Arguments
+
+Read the descriptions in the `--help` above. I'll maybe add more details in here later.
+
 # Examples
 - The following examples use a small test dataset (called cbs_example_data_A.csv) to illustrate how some of the arguments work. 
-- Data are printed to the console (using `-o stdout`) rather than saved in files so that we can the results here.
+- Data are printed to the console (using `-o stdout`) rather than saved in files so that we can the results here. Therefore, the second positional argument (`output_name`) is unused.
 - Data results are compressed / truncated to fit in this text view (see the columns of `...`)
 
 ```shell_session
