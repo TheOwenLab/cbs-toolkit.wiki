@@ -5,7 +5,7 @@ Want to learn about the data created by your CBS trial?
 (links to pages, TBI)
 
 Learn the lingo:
-- [Glossary](https://github.com/TheOwenLab/cbs-toolkit/wiki/Glossary)
+- [Terminology](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology)
 
 # Software
 Want to use our software toolkit?

@@ -4,3 +4,4 @@
   - cbs_score_calculator
   - cbs_encrypt
   - cbs_decrypt
+- [Terminology](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology)
