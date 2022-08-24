@@ -3,7 +3,7 @@
 - This application is under construction and the instructions are still incomplete. 
 - I'm not convinced that this is the best to do these kinds of analyses. A better approach might be to use the normative data and regression-based approach from [Wild et al. 2022](https://github.com/TheOwenLab/2021-Wild-et-al-COVID-Cognition).
 - Use this script at your own risk!
-- the CBS Python Docker image `ghcr.io/theowenlab/cbspython:latest` currently has WORKING version of this script.
+- the CBS Python Docker image `ghcr.io/theowenlab/cbspython:latest` currently has a WORKING version of this script.
 
 # Introduction
 
@@ -14,11 +14,11 @@ this program will:
 - create custom age-/gender-matched norms for your participants
 - calculate z-scores for every test score and feature
 - calculate domain scores based on the tests you have (using a conditional-mean
-    method to replace missing scores)
+    [method](https://www.sciencedirect.com/science/article/abs/pii/S016974399600007X) to replace missing scores)
 - create age-/gender-matched norms for those domain scores, and
 - calculate z-scores for the domain scores
 
-The dataset used for creating norms and the PCA loadings (used to calculate domain scores) comes from [Hampshire et al. 2012](https://www.sciencedirect.com/science/article/pii/S0896627312005843). These data are obviously quite old, and were collecting using an older version of the tasks with different graphics running in a different language. So, there might be unnacounted differences between this legacy dataset and your modern CBS data. See the Disclaimers above!
+The data used for creating norms and calculating the the PCA loadings (used to calculate domain scores) come from [Hampshire et al. 2012](https://www.sciencedirect.com/science/article/pii/S0896627312005843). These data are obviously quite old, and were collecting using an older version of the tasks with different graphics running in a different language. So, there might be unaccounted differences between this legacy dataset and your modern CBS data. See the Disclaimers above!
 
 Nonetheless, this exact method (in fact, this code) has been used in published [studies](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215203).
 
