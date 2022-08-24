@@ -34,6 +34,7 @@ Our image is not stored on the DockerHub registry, but rather in a GitHub packag
 export GH_PAT=PASTE_YOUR_TOKEN_HERE
 echo $GH_PAT | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
 ```
+Note: You are probably going to need to use your token more than once, e.g., if you have to re-pull the Docker image for updates. Good practice would be to add the `export GH_PAT=PASTE_YOUR_TOKEN_HERE` to your `~/.bashrc`, `~/.profile`, or equivalent file. That way the environment variable `GH_PAT` will always be available when you start a new terminal (also, note that GitHub will only show you your token **once** when it is generated).
 
 4. Pull the image from the GH registry to your local machine:
 ```
