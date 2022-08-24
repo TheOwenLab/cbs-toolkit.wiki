@@ -3,7 +3,7 @@
 - This application is under construction and the instructions are still incomplete. 
 - I'm not convinced that this is the best to do these kinds of analyses. A better approach might be to use the normative data and regression-based approach from [Wild et al. 2022](https://github.com/TheOwenLab/2021-Wild-et-al-COVID-Cognition).
 - Use this script at your own risk!
-- NOTE: the CBS Python Docker image `ghcr.io/theowenlab/cbspython:latest` currently has a broken version of this script that doesn't work. I will push an updated image soon, and update this note when I have done so.
+- the CBS Python Docker image `ghcr.io/theowenlab/cbspython:latest` currently has WORKING version of this script.
 
 # Introduction
 
