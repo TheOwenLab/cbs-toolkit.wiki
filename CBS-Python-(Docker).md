@@ -48,7 +48,7 @@ The toolkit provided in this Docker image is really just a collection of Python 
 ## [cbs_parse_data](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_parse_data)
 The script takes as an input a raw CBS .csv data export and parses/extracts all kinds of score feature data and saves them into a nice wideform format with one row per [assessment](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology#assessment). 
 
-## cbs_score_calculator
+## [cbs_score_calculator](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_score_calculator)
 Parses the data like the previous script, but also:
  - generates age/gender matched norms for each participant in your dataset,
  - z-scores all test scores and their features,

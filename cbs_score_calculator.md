@@ -1,13 +1,11 @@
-# Cambridge Brain Sciences (CBS) Score Calculator
-
-## Disclaimer
+# Disclaimer
 
 - This application is under construction and the instructions are still incomplete. 
 - I'm not convinced that this is the best to do these kinds of analyses. A better approach might be to use the normative data and regression-based approach from [Wild et al. 2022](https://github.com/TheOwenLab/2021-Wild-et-al-COVID-Cognition).
 - Use this script at your own risk!
 - NOTE: the CBS Python Docker image `ghcr.io/theowenlab/cbspython:latest` currently has a broken version of this script that doesn't work. I will push an updated image soon, and update this note when I have done so.
 
-## Introduction
+# Introduction
 
 This app is intended to be used with data downloaded from the Cambridge
 Brain Sciences research (admin) portal. Given data from your research trial,
@@ -24,15 +22,15 @@ The dataset used for creating norms and the PCA loadings (used to calculate doma
 
 Nonetheless, this exact method (in fact, this code) has been used in published [studies](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215203).
 
-## Limitations
+# Limitations
 1. It only runs from the command line, and there is no user interface.
 3. Error messages are not very helpful.
 4. Your data has to conform to a specific format (see Instructions 2 & 3).
 
-## Installation
+# Installation
 Simply install the [CBS Python Docker image](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker)) and then you can run this script using a `docker run ...` command.
 
-## Help
+# Help
 ```shell_session
 $ cbs_score_calculator --help
 
@@ -62,7 +60,7 @@ optional arguments:
                         been reached. (default: 50)
 ```
 
-## Instructions
+# Instructions
 1. Obtain a spreadsheet containing all your test scores from the CBS admin interface; that is, a raw .csv export for your CBS trial. Make sure you check the options on the far right to include all the data fields (Include Raw Score, Include Legacy Raw Score, and Include Legacy Raw Data); don't split into multiple files (the fourth checkbox). Don't modify anything in this file by hand, but you can rename it something less cumbersome than the default. You can call it something like `my_scores.csv`.
 
 
@@ -92,13 +90,13 @@ docker run --rm -it -v $PWD:/tmp -w /tmp ghcr.io/theowenlab/cbspython:latest cbs
 * Changing the input and output paths using `-i` and `-o` may not work as expected when running this inside Docker, because paths are relative to the running container's point of view. Directories *inside* your present working directory will be fine, but directories above or beside will not work. If this is your use case, a workaround would be to map those folders as volumes to the Docker container (e.g., `-v /mydatadirectory:/data`) then use the mapped folder name as the option for `-i` or `-o`.
 
 
-### Problems with Step 4?
+# Problems with Step 4?
 - Re-check the file names
 - Double check the paths
 - Triple check that the files named properly and exist in the correct locations
 - Quadruple check sure that .csv files are formatted properly
 
-## Success?
+# Success?
 
 If you made it this far, there should be 6 new .csv files in your `cbs_data`
 folder:
@@ -146,6 +144,6 @@ folder:
 6. `_matched_domain_z-scores.csv` contains the domain scores that have been
     converted into z-scores using the norms from step 5.
 
-## Future plans?
+# Future plans?
 Yes, there are plans to improve this - like make it into a web application.
 
