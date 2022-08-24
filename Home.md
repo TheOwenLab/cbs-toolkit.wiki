@@ -13,7 +13,7 @@ Want to use our software toolkit?
 
 Learn about the specific tools:
 - [cbs_parse_data](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_parse_data)
-- cbs_score_calculator
+- [cbs_score_calculator](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_score_calculator)
 - cbs_encrypt
 - cbs_decrypt
 
