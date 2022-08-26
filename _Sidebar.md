@@ -1,4 +1,5 @@
 - [Home](https://github.com/TheOwenLab/cbs-toolkit/wiki)
+- [Score Features](https://github.com/TheOwenLab/cbs-toolkit/wiki/Score-Features)
 - [CBS Python (Docker)](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker))
   - [cbs_parse_data](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_parse_data)
   - [cbs_score_calculator](https://github.com/TheOwenLab/cbs-toolkit/wiki/cbs_score_calculator)

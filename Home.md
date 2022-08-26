@@ -2,7 +2,9 @@ Welcome to the **cbs-toolkit** wiki!
 
 # Data
 Want to learn about the data created by your CBS trial?
-(links to pages, TBI)
+
+Here's a list of all the data features that are provided by each task
+- [Score Features](https://github.com/TheOwenLab/cbs-toolkit/wiki/Score-Features)
 
 Learn the lingo:
 - [Terminology](https://github.com/TheOwenLab/cbs-toolkit/wiki/Terminology)
