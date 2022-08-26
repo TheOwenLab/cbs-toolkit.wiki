@@ -2,7 +2,7 @@
 
 Here you will find instructions about installing and using our software toolkit (aka CBS Python) that is contained in a pre-built and (hopefully!) easy-to-use [Docker](https://www.docker.com/) image.
 
-Basically, this Docker image contains a functional Python environment for working with Cambridge Brain Sciences (CBS) data. It includes custom Python packages (and their required dependencies) for performing common preprocessing routines. Consider this Docker image an alternative to having to install and maintain a Python development environment; instead, just spin up a container and make use of all the Python-ic goodness stored inside! You can preprocess your CBS datasets to extract score features, re-organize the data, calculate norms, calculate domain scores, encrypt your data files, and other things. These functions are all accessed using ["Script Entrypoints"](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker)#script-entrypoints) - see below for descriptions. 
+Basically, this Docker image contains a functional Python environment for working with Cambridge Brain Sciences (CBS) data. It includes custom Python packages (and their required dependencies) for performing common preprocessing routines. Consider this Docker image an alternative to having to install and maintain a Python development environment; instead, just spin up a container and make use of all the Python-ic goodness stored inside! You can preprocess your CBS datasets to extract score features, re-organize the data, calculate norms, calculate domain scores, encrypt your data files, and other things. These functions are all accessed using [Script Entrypoints](https://github.com/TheOwenLab/cbs-toolkit/wiki/CBS-Python-(Docker)#script-entrypoints) - see below for descriptions. 
 
 Note, these tools do not include any statistics or analysis routines! You'll have to use your software of choice (R, SPSS, Python, etc.) to read and analyze the data saved by the commands you run here.
 
@@ -34,6 +34,7 @@ Our image is not stored on the DockerHub registry, but rather in a GitHub packag
 export GH_PAT=PASTE_YOUR_TOKEN_HERE
 echo $GH_PAT | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
 ```
+Note: You are probably going to need to use your token more than once, e.g., if you have to re-pull the Docker image for updates. Good practice would be to add the `export GH_PAT=PASTE_YOUR_TOKEN_HERE` to your `~/.bashrc`, `~/.profile`, or equivalent file. That way the environment variable `GH_PAT` will always be available when you start a new terminal (also, note that GitHub will only show you your token **once** when it is generated).
 
 4. Pull the image from the GH registry to your local machine:
 ```
