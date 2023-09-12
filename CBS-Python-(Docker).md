@@ -28,7 +28,7 @@ docker run hello-world
 Our image is not stored on the DockerHub registry, but rather in a GitHub package associated with this repository. To use this image with Docker on your machine you will need to jump through a few extra hoops. 
 
 1. The image is stored in a *private* GH pcakage (for now), and to gain read access you will need to be added to TheOwenLab's "collaborators" team. Message me on the [Discussion Board](https://github.com/TheOwenLab/cbs-toolkit/discussions) or via [email](conorwild@gmail.com) with your GitHub account name and your intended use case, and I will will grant you access.
-2. Create a [Personal Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) for your GitHub account. This acts like a secondary password for your account that grants restricted permissions. The only "scope" (permission) required for our purposes is `read:packages`.
+2. Create a [Personal Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) for your GitHub account. [UPDATE: use "classic" token, and not "fine grained" one] This acts like a secondary password for your account that grants restricted permissions. The only "scope" (permission) required for our purposes is `read:packages`.
 3. In your terminal, use your new token to log the Docker application into the [Github container registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry):
 ```
 export GH_PAT=PASTE_YOUR_TOKEN_HERE
