@@ -92,6 +92,7 @@ docker run --rm -it -v $PWD:/tmp -w /tmp ghcr.io/theowenlab/cbspython:latest cbs
 
 # Problems with Step 4?
 - Re-check the file names
+- Make sure the order of arguments is correct. The first file is your raw CBS scores and the second one should be the subject info.
 - Double check the paths
 - Triple check that the files named properly and exist in the correct locations
 - Quadruple check sure that .csv files are formatted properly
