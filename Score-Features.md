@@ -18,6 +18,9 @@
 
 
 ## Double Trouble (DT)
+
+Note (2026-11-26) that interpretation of condition codes (CC, CI, IC, II) differs from the Creyos platform (specifically, the Creyos interpretation guide). In the Creyos platform the first letter indicates the congruence of the color of the bottom (target) words and the second letter indicates the congruence of the top (probe) word. Here (i.e., when using our toolkit) the order is reversed: the first letter applies to top (probe) and the second letter applies to bottom (target) words.
+
 | **Feature**     | **Location**          | **Description**                                                                                                                                         | **Notes**                                                                                  |
 |-----------------|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
 | final_score     | Score                                         | Final score - # of correct - # of incorrect                                                                                                             | Score displayed to user                                                                    |
